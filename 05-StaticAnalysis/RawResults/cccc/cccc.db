@@ -1,0 +1,123 @@
+CCCC_Module@ActionInitialization@class@
+CCCC_ModExt@ActionInitialization@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh@39@definition@F???0@LOC:8 COM:1 MVG:0@0@d@
+CCCC_Module@DetectorConstruction@class@
+CCCC_ModExt@DetectorConstruction@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh@42@definition@F???0@LOC:9 COM:1 MVG:1@0@d@
+CCCC_Module@EventAction@class@
+CCCC_ModExt@EventAction@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh@44@definition@F???0@LOC:9 COM:1 MVG:0@0@d@
+CCCC_ModExt@EventAction@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh@39@declaration@????2@LOC:1 COM:0 MVG:0@2@D@
+CCCC_Module@G4Event@class@
+CCCC_ModExt@G4Event@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh@35@declaration@????2@LOC:1 COM:26 MVG:0@2@D@
+CCCC_ModExt@G4Event@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh@35@declaration@????2@LOC:1 COM:0 MVG:0@2@D@
+CCCC_Module@G4LogicalVolume@class@
+CCCC_ModExt@G4LogicalVolume@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh@35@declaration@????2@LOC:1 COM:0 MVG:0@2@D@
+CCCC_Module@G4ParticleGun@class@
+CCCC_ModExt@G4ParticleGun@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh@34@declaration@????2@LOC:1 COM:26 MVG:0@2@D@
+CCCC_Module@G4Run@class@
+CCCC_ModExt@G4Run@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh@36@declaration@????2@LOC:1 COM:26 MVG:0@2@D@
+CCCC_Module@G4Step@class@
+CCCC_ModExt@G4Step@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh@34@declaration@????2@LOC:1 COM:26 MVG:0@2@D@
+CCCC_Module@G4UserEventAction@@
+CCCC_Module@G4UserRunAction@@
+CCCC_Module@G4UserSteppingAction@@
+CCCC_Module@G4VPhysicalVolume@class@
+CCCC_ModExt@G4VPhysicalVolume@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh@34@declaration@????2@LOC:1 COM:26 MVG:0@2@D@
+CCCC_Module@G4VUserActionInitialization@@
+CCCC_Module@G4VUserDetectorConstruction@@
+CCCC_Module@G4VUserPrimaryGeneratorAction@@
+CCCC_Module@G4double@@
+CCCC_Module@PrimaryGeneratorAction@class@
+CCCC_ModExt@PrimaryGeneratorAction@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh@45@definition@F???0@LOC:8 COM:7 MVG:1@0@d@
+CCCC_Module@RunAction@class@
+CCCC_ModExt@RunAction@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh@40@declaration@????2@LOC:1 COM:0 MVG:0@2@D@
+CCCC_ModExt@RunAction@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh@47@definition@F???0@LOC:11 COM:5 MVG:0@0@d@
+CCCC_Module@SteppingAction@class@
+CCCC_ModExt@SteppingAction@class@snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh@43@definition@F???0@LOC:8 COM:2 MVG:0@0@d@
+CCCC_Module@anonymous@@
+CCCC_Module@char@builtin@
+CCCC_ModExt@char@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@double@builtin@
+CCCC_ModExt@double@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@float@builtin@
+CCCC_ModExt@float@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@int@builtin@
+CCCC_ModExt@int@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@long@builtin@
+CCCC_ModExt@long@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@void@builtin@
+CCCC_ModExt@void@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Member@ActionInitialization@Build@@()@
+CCCC_MemExt@ActionInitialization@Build@@()@snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc@49@definition@T????@LOC:9 COM:1 MVG:0@?@d@
+CCCC_Member@ActionInitialization@BuildForMaster@@()@
+CCCC_MemExt@ActionInitialization@BuildForMaster@@()@snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc@41@definition@T????@LOC:5 COM:1 MVG:0@?@d@
+CCCC_Member@DetectorConstruction@Construct@@()@
+CCCC_MemExt@DetectorConstruction@Construct@@()@snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc@44@definition@F????@LOC:76 COM:75 MVG:1@?@d@
+CCCC_Member@EventAction@BeginOfEventAction@@(const G4Event *)@
+CCCC_MemExt@EventAction@BeginOfEventAction@@(const G4Event *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc@42@definition@F????@LOC:4 COM:1 MVG:0@?@d@
+CCCC_Member@EventAction@EndOfEventAction@@(const G4Event *)@
+CCCC_MemExt@EventAction@EndOfEventAction@@(const G4Event *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc@49@definition@F????@LOC:4 COM:2 MVG:0@?@d@
+CCCC_Member@EventAction@EventAction@@(RunAction *)@
+CCCC_MemExt@EventAction@EventAction@@(RunAction *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc@38@definition@F????@LOC:1 COM:1 MVG:0@?@d@
+CCCC_MemExt@EventAction@EventAction@@(RunAction *)@snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh@47@declaration@F???0@LOC:1 COM:0 MVG:0@0@D@
+CCCC_Member@PrimaryGeneratorAction@GeneratePrimaries@@(G4Event *)@
+CCCC_MemExt@PrimaryGeneratorAction@GeneratePrimaries@@(G4Event *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc@67@definition@F????@LOC:26 COM:6 MVG:2@?@d@
+CCCC_Member@PrimaryGeneratorAction@PrimaryGeneratorAction@@()@
+CCCC_MemExt@PrimaryGeneratorAction@PrimaryGeneratorAction@@()@snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc@44@definition@F????@LOC:11 COM:2 MVG:0@?@d@
+CCCC_MemExt@PrimaryGeneratorAction@PrimaryGeneratorAction@@()@snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh@48@declaration@F???0@LOC:1 COM:0 MVG:0@0@D@
+CCCC_Member@PrimaryGeneratorAction@~PrimaryGeneratorAction@@()@
+CCCC_MemExt@PrimaryGeneratorAction@~PrimaryGeneratorAction@@()@snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc@60@definition@F????@LOC:4 COM:1 MVG:0@?@d@
+CCCC_Member@RunAction@AddEdep@@(G4double)@
+CCCC_MemExt@RunAction@AddEdep@@(G4double)@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@145@definition@F????@LOC:5 COM:1 MVG:0@?@d@
+CCCC_Member@RunAction@BeginOfRunAction@@(const G4Run *)@
+CCCC_MemExt@RunAction@BeginOfRunAction@@(const G4Run *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@70@definition@F????@LOC:6 COM:3 MVG:0@?@d@
+CCCC_Member@RunAction@EndOfRunAction@@(const G4Run *)@
+CCCC_MemExt@RunAction@EndOfRunAction@@(const G4Run *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@82@definition@F????@LOC:45 COM:9 MVG:5@?@d@
+CCCC_Member@RunAction@RunAction@@()@
+CCCC_MemExt@RunAction@RunAction@@()@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@48@definition@F????@LOC:14 COM:4 MVG:0@?@d@
+CCCC_MemExt@RunAction@RunAction@@()@snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh@50@declaration@F???0@LOC:1 COM:0 MVG:0@0@D@
+CCCC_Member@SteppingAction@SteppingAction@@(EventAction *)@
+CCCC_MemExt@SteppingAction@SteppingAction@@(EventAction *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc@44@definition@F????@LOC:1 COM:1 MVG:0@?@d@
+CCCC_MemExt@SteppingAction@SteppingAction@@(EventAction *)@snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh@46@declaration@F???0@LOC:1 COM:0 MVG:0@0@D@
+CCCC_Member@SteppingAction@UserSteppingAction@@(const G4Step *)@
+CCCC_MemExt@SteppingAction@UserSteppingAction@@(const G4Step *)@snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc@48@definition@F????@LOC:11 COM:5 MVG:2@?@d@
+CCCC_Member@anonymous@main@@(int,char **)@
+CCCC_MemExt@anonymous@main@@(int,char **)@snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc@44@definition@F????@LOC:33 COM:28 MVG:2@?@d@
+CCCC_UseRel@G4VUserActionInitialization@ActionInitialization@
+CCCC_UseExt@G4VUserActionInitialization@ActionInitialization@snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh@39@inheritance@????0@*@0@I@
+CCCC_UseRel@G4VUserDetectorConstruction@DetectorConstruction@
+CCCC_UseExt@G4VUserDetectorConstruction@DetectorConstruction@snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh@42@inheritance@????0@*@0@I@
+CCCC_UseRel@G4Event@EventAction@
+CCCC_UseExt@G4Event@EventAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc@42@pass by reference@F????@*@?@p@
+CCCC_UseExt@G4Event@EventAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc@49@pass by reference@F????@*@?@p@
+CCCC_UseRel@G4UserEventAction@EventAction@
+CCCC_UseExt@G4UserEventAction@EventAction@snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh@44@inheritance@????0@*@0@I@
+CCCC_UseRel@RunAction@EventAction@
+CCCC_UseExt@RunAction@EventAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc@38@pass by reference@?????@*@?@p@
+CCCC_UseExt@RunAction@EventAction@snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh@47@pass by reference@F???0@*@0@p@
+CCCC_UseRel@G4Event@PrimaryGeneratorAction@
+CCCC_UseExt@G4Event@PrimaryGeneratorAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc@67@pass by reference@F????@*@?@p@
+CCCC_UseRel@G4VUserPrimaryGeneratorAction@PrimaryGeneratorAction@
+CCCC_UseExt@G4VUserPrimaryGeneratorAction@PrimaryGeneratorAction@snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh@45@inheritance@????0@*@0@I@
+CCCC_UseRel@G4Run@RunAction@
+CCCC_UseExt@G4Run@RunAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@70@pass by reference@F????@*@?@p@
+CCCC_UseExt@G4Run@RunAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@82@pass by reference@F????@*@?@p@
+CCCC_UseRel@G4UserRunAction@RunAction@
+CCCC_UseExt@G4UserRunAction@RunAction@snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh@47@inheritance@????0@*@0@I@
+CCCC_UseRel@G4double@RunAction@
+CCCC_UseExt@G4double@RunAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@145@pass by value@F????@*@?@P@
+CCCC_UseRel@EventAction@SteppingAction@
+CCCC_UseExt@EventAction@SteppingAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc@44@pass by reference@?????@*@?@p@
+CCCC_UseExt@EventAction@SteppingAction@snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh@46@pass by reference@F???0@*@0@p@
+CCCC_UseRel@G4Step@SteppingAction@
+CCCC_UseExt@G4Step@SteppingAction@snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc@48@pass by reference@F????@*@?@p@
+CCCC_UseRel@G4UserSteppingAction@SteppingAction@
+CCCC_UseExt@G4UserSteppingAction@SteppingAction@snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh@43@inheritance@????0@*@0@I@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc@1@<file scope items>@F????@LOC:1 COM:28 MVG:0@?@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc@1@<file scope items>@T????@LOC:4 COM:29 MVG:0@?@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc@1@<file scope items>@F????@LOC:4 COM:29 MVG:0@?@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc@1@<file scope items>@F????@LOC:4 COM:29 MVG:0@?@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc@1@<file scope items>@F????@LOC:4 COM:29 MVG:0@?@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc@1@<file scope items>@F????@LOC:4 COM:29 MVG:0@?@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc@1@<file scope items>@F????@LOC:4 COM:29 MVG:0@?@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh@1@<file scope items>@F???0@LOC:4 COM:28 MVG:0@0@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh@1@<file scope items>@F???0@LOC:4 COM:2 MVG:0@0@r@
+CCCC_RejExt@snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh@1@<file scope items>@F???0@LOC:4 COM:2 MVG:0@0@r@

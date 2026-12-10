@@ -2,3 +2,7 @@
 .delivery/
 snapshot/
 05-StaticAnalysis/.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+geant4-11.3.2-win64/

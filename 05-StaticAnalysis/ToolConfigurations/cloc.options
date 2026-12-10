@@ -1,0 +1,5 @@
+# cloc options used by run_all.sh steps "inventory" and "complexity" (REQ-006, REQ-007).
+--by-file
+--csv
+--quiet
+--hide-rate

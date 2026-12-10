@@ -1,0 +1,2 @@
+# cccc options used by run_all.sh step "cccc" (REQ-008). Output directory is added by the step.
+--lang=c++

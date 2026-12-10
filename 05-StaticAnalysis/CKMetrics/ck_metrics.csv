@@ -1,0 +1,7 @@
+class,WMC,DIT_B1_only,DIT_incl_Geant4,NOC,CBO_internal,CBO_external,RFC,LCOM,LCOM_variant,tool_method
+ActionInitialization,2,0,1,0,4,1,12,2,LCOM4,WMC:lizard; DIT/NOC:ck_metrics.py(libclang)=cccc; CBO:ck_metrics.py(libclang) (cccc CBO=1); RFC/LCOM:ck_metrics.py(libclang)
+DetectorConstruction,2,0,1,0,2,10,13,1,LCOM4,WMC:lizard; DIT/NOC:ck_metrics.py(libclang)=cccc; CBO:ck_metrics.py(libclang) (cccc CBO=1); RFC/LCOM:ck_metrics.py(libclang)
+EventAction,4,0,1,0,3,2,6,1,LCOM4,WMC:lizard; DIT/NOC:ck_metrics.py(libclang)=cccc; CBO:ck_metrics.py(libclang) (cccc CBO=4); RFC/LCOM:ck_metrics.py(libclang)
+PrimaryGeneratorAction,6,0,1,0,2,15,23,1,LCOM4,WMC:lizard; DIT/NOC:ck_metrics.py(libclang)=cccc; CBO:ck_metrics.py(libclang) (cccc CBO=2); RFC/LCOM:ck_metrics.py(libclang)
+RunAction,8,0,1,0,4,13,29,2,LCOM4,WMC:lizard; DIT/NOC:ck_metrics.py(libclang)=cccc; CBO:ck_metrics.py(libclang) (cccc CBO=4); RFC/LCOM:ck_metrics.py(libclang)
+SteppingAction,3,0,1,0,3,8,13,1,LCOM4,WMC:lizard; DIT/NOC:ck_metrics.py(libclang)=cccc; CBO:ck_metrics.py(libclang) (cccc CBO=3); RFC/LCOM:ck_metrics.py(libclang)

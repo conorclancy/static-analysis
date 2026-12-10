@@ -1,0 +1,4 @@
+lizard==1.26.1
+libclang==18.1.1
+pytest==9.2.0
+ruff==0.17.6

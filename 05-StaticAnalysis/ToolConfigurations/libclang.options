@@ -1,0 +1,5 @@
+# Compiler arguments passed to libclang by the CK script (REQ-009/REQ-010).
+# Include paths (B1/include and the snapshot's source/**/include) are added by the script.
+-x
+c++
+-std=c++17

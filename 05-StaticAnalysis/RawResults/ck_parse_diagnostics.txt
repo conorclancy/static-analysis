@@ -1,0 +1,335 @@
+# libclang parse diagnostics for the CK script, Geant4 v11.5.0 (commit fa6599bdfb5e87df16513f09129c692d1805bf13)
+# Command: 05-StaticAnalysis/.venv/bin/python 05-StaticAnalysis/ToolConfigurations/ck_metrics.py --root .
+# Compiler arguments: -x c++ -std=c++17 -Isnapshot/geant4-v11.5.0/examples/basic/B1/include -I<tmp>/geant4_source_include.hmap -I<tmp>/config -isystem /usr/lib/gcc/x86_64-linux-gnu/15/include
+# <tmp>/geant4_source_include.hmap is a clang header map generated for this run: it maps each of the 4507 header names found in the 146 snapshot directories below to snapshot/geant4-v11.5.0/<dir>/<header> (first directory in sorted order wins, as with -I in that order). It replaces ~150 -I options, which make clang probe every directory on /mnt/c (about 160 s per file).
+# <tmp>/config holds the CMake-generated headers (from their .in templates, Geant4 default options): G4GlobalConfig.hh, G4GeomConfig.hh
+# -isystem /usr/lib/gcc/x86_64-linux-gnu/15/include: GCC builtin headers (the libclang wheel ships none).
+#
+# Snapshot include directories (146), in -I order:
+#   snapshot/geant4-v11.5.0/source/analysis/accumulables/include
+#   snapshot/geant4-v11.5.0/source/analysis/csv/include
+#   snapshot/geant4-v11.5.0/source/analysis/factory/include
+#   snapshot/geant4-v11.5.0/source/analysis/hdf5/include
+#   snapshot/geant4-v11.5.0/source/analysis/hntools/include
+#   snapshot/geant4-v11.5.0/source/analysis/management/include
+#   snapshot/geant4-v11.5.0/source/analysis/root/include
+#   snapshot/geant4-v11.5.0/source/analysis/xml/include
+#   snapshot/geant4-v11.5.0/source/digits_hits/detector/include
+#   snapshot/geant4-v11.5.0/source/digits_hits/digits/include
+#   snapshot/geant4-v11.5.0/source/digits_hits/hits/include
+#   snapshot/geant4-v11.5.0/source/digits_hits/scorer/include
+#   snapshot/geant4-v11.5.0/source/digits_hits/utils/include
+#   snapshot/geant4-v11.5.0/source/error_propagation/include
+#   snapshot/geant4-v11.5.0/source/event/include
+#   snapshot/geant4-v11.5.0/source/externals/clhep/include
+#   snapshot/geant4-v11.5.0/source/externals/expat/include
+#   snapshot/geant4-v11.5.0/source/externals/g4tools/include
+#   snapshot/geant4-v11.5.0/source/externals/ptl/include
+#   snapshot/geant4-v11.5.0/source/externals/zlib/include
+#   snapshot/geant4-v11.5.0/source/g3tog4/include
+#   snapshot/geant4-v11.5.0/source/geometry/biasing/include
+#   snapshot/geant4-v11.5.0/source/geometry/divisions/include
+#   snapshot/geant4-v11.5.0/source/geometry/magneticfield/include
+#   snapshot/geant4-v11.5.0/source/geometry/management/include
+#   snapshot/geant4-v11.5.0/source/geometry/navigation/include
+#   snapshot/geant4-v11.5.0/source/geometry/solids/Boolean/include
+#   snapshot/geant4-v11.5.0/source/geometry/solids/CSG/include
+#   snapshot/geant4-v11.5.0/source/geometry/solids/specific/include
+#   snapshot/geant4-v11.5.0/source/geometry/volumes/include
+#   snapshot/geant4-v11.5.0/source/global/HEPGeometry/include
+#   snapshot/geant4-v11.5.0/source/global/HEPNumerics/include
+#   snapshot/geant4-v11.5.0/source/global/HEPRandom/include
+#   snapshot/geant4-v11.5.0/source/global/management/include
+#   snapshot/geant4-v11.5.0/source/graphics_reps/include
+#   snapshot/geant4-v11.5.0/source/intercoms/include
+#   snapshot/geant4-v11.5.0/source/interfaces/core/include
+#   snapshot/geant4-v11.5.0/source/interfaces/implementation/include
+#   snapshot/geant4-v11.5.0/source/materials/include
+#   snapshot/geant4-v11.5.0/source/parameterisations/channeling/include
+#   snapshot/geant4-v11.5.0/source/parameterisations/gflash/include
+#   snapshot/geant4-v11.5.0/source/particles/adjoint/include
+#   snapshot/geant4-v11.5.0/source/particles/bosons/include
+#   snapshot/geant4-v11.5.0/source/particles/hadrons/barions/include
+#   snapshot/geant4-v11.5.0/source/particles/hadrons/ions/include
+#   snapshot/geant4-v11.5.0/source/particles/hadrons/mesons/include
+#   snapshot/geant4-v11.5.0/source/particles/leptons/include
+#   snapshot/geant4-v11.5.0/source/particles/management/include
+#   snapshot/geant4-v11.5.0/source/particles/shortlived/include
+#   snapshot/geant4-v11.5.0/source/particles/utils/include
+#   snapshot/geant4-v11.5.0/source/persistency/ascii/include
+#   snapshot/geant4-v11.5.0/source/persistency/gdml/include
+#   snapshot/geant4-v11.5.0/source/persistency/mctruth/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/builders/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/decay/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/electromagnetic/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/factory/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/gamma_lepto_nuclear/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/hadron_elastic/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/hadron_inelastic/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/ions/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/limiters/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/constructors/stopping/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/lists/include
+#   snapshot/geant4-v11.5.0/source/physics_lists/util/include
+#   snapshot/geant4-v11.5.0/source/processes/biasing/generic/include
+#   snapshot/geant4-v11.5.0/source/processes/biasing/importance/include
+#   snapshot/geant4-v11.5.0/source/processes/biasing/management/include
+#   snapshot/geant4-v11.5.0/source/processes/cuts/include
+#   snapshot/geant4-v11.5.0/source/processes/decay/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/adjoint/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/dna/management/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/dna/models/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/dna/molecules/management/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/dna/molecules/types/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/dna/processes/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/dna/utils/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/highenergy/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/lowenergy/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/muons/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/pii/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/polarisation/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/standard/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/utils/include
+#   snapshot/geant4-v11.5.0/source/processes/electromagnetic/xrays/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/cross_sections/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/management/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/abla/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/abrasion/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/binary_cascade/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/cascade/cascade/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/coherent_elastic/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/ablation/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/evaporation/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/fermi_breakup/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/fission/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/gem_evaporation/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/handler/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/management/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/multifragmentation/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/photon_evaporation/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/de_excitation/util/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/em_dissociation/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/fission/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/gamma_nuclear/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/im_r_matrix/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/inclxx/incl_physics/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/inclxx/interface/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/inclxx/utils/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/lend/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/lepto_nuclear/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/nudex/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/particle_hp/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/parton_string/diffraction/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/parton_string/hadronization/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/parton_string/management/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/parton_string/qgsm/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/pre_equilibrium/exciton_model/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/qmd/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/quasi_elastic/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/radioactive_decay/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/models/theo_high_energy/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/processes/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/stopping/include
+#   snapshot/geant4-v11.5.0/source/processes/hadronic/util/include
+#   snapshot/geant4-v11.5.0/source/processes/management/include
+#   snapshot/geant4-v11.5.0/source/processes/optical/include
+#   snapshot/geant4-v11.5.0/source/processes/parameterisation/include
+#   snapshot/geant4-v11.5.0/source/processes/scoring/include
+#   snapshot/geant4-v11.5.0/source/processes/solidstate/channeling/include
+#   snapshot/geant4-v11.5.0/source/processes/transportation/include
+#   snapshot/geant4-v11.5.0/source/readout/include
+#   snapshot/geant4-v11.5.0/source/run/include
+#   snapshot/geant4-v11.5.0/source/track/include
+#   snapshot/geant4-v11.5.0/source/tracking/include
+#   snapshot/geant4-v11.5.0/source/visualization/FukuiRenderer/include
+#   snapshot/geant4-v11.5.0/source/visualization/OpenGL/include
+#   snapshot/geant4-v11.5.0/source/visualization/OpenInventor/include
+#   snapshot/geant4-v11.5.0/source/visualization/RayTracer/include
+#   snapshot/geant4-v11.5.0/source/visualization/ToolsSG/include
+#   snapshot/geant4-v11.5.0/source/visualization/Tree/include
+#   snapshot/geant4-v11.5.0/source/visualization/VRML/include
+#   snapshot/geant4-v11.5.0/source/visualization/Vtk/include
+#   snapshot/geant4-v11.5.0/source/visualization/gMocren/include
+#   snapshot/geant4-v11.5.0/source/visualization/management/include
+#   snapshot/geant4-v11.5.0/source/visualization/modeling/include
+# --- generated G4GlobalConfig.hh ---
+#   //
+#   // ********************************************************************
+#   // * License and Disclaimer                                           *
+#   // *                                                                  *
+#   // * The  Geant4 software  is  copyright of the Copyright Holders  of *
+#   // * the Geant4 Collaboration.  It is provided  under  the terms  and *
+#   // * conditions of the Geant4 Software License,  included in the file *
+#   // * LICENSE and available at  http://cern.ch/geant4/license .  These *
+#   // * include a list of copyright holders.                             *
+#   // *                                                                  *
+#   // * Neither the authors of this software system, nor their employing *
+#   // * institutes,nor the agencies providing financial support for this *
+#   // * work  make  any representation or  warranty, express or implied, *
+#   // * regarding  this  software system or assume any liability for its *
+#   // * use.  Please see the license in the file  LICENSE  and URL above *
+#   // * for the full disclaimer and the limitation of liability.         *
+#   // *                                                                  *
+#   // * This  code  implementation is the result of  the  scientific and *
+#   // * technical work of the GEANT4 collaboration.                      *
+#   // * By using,  copying,  modifying or  distributing the software (or *
+#   // * any work based  on the software)  you  agree  to acknowledge its *
+#   // * use  in  resulting  scientific  publications,  and indicate your *
+#   // * acceptance of all terms of the Geant4 Software license.          *
+#   // ********************************************************************
+#   //
+#   //! \file G4GlobalConfig.hh
+#   //! \brief Public global preprocessor defines
+#   
+#   #ifndef G4GLOBALCONFIG_HH
+#   #define G4GLOBALCONFIG_HH
+#   
+#   //! \def G4MULTITHREADED
+#   //! \brief Defined if Geant4 is built with Multithreading support
+#   #define G4MULTITHREADED
+#   
+#   //! \def G4_STORE_TRAJECTORY
+#   //! \brief Defined if Geant4 is built with trajectory storage
+#   #define G4_STORE_TRAJECTORY
+#   
+#   //! \def G4VERBOSE
+#   //! \brief Defined if Geant4 is built with additional verbosity in logging
+#   #define G4VERBOSE
+#   
+#   //! \def GEANT4_USE_TBB
+#   //! \brief Defined if Geant4 built with TBB support
+#   /* #undef GEANT4_USE_TBB */
+#   
+#   #endif // G4GLOBALCONFIG_HH
+# --- generated G4GeomConfig.hh ---
+#   //
+#   // ********************************************************************
+#   // * License and Disclaimer                                           *
+#   // *                                                                  *
+#   // * The  Geant4 software  is  copyright of the Copyright Holders  of *
+#   // * the Geant4 Collaboration.  It is provided  under  the terms  and *
+#   // * conditions of the Geant4 Software License,  included in the file *
+#   // * LICENSE and available at  http://cern.ch/geant4/license .  These *
+#   // * include a list of copyright holders.                             *
+#   // *                                                                  *
+#   // * Neither the authors of this software system, nor their employing *
+#   // * institutes,nor the agencies providing financial support for this *
+#   // * work  make  any representation or  warranty, express or implied, *
+#   // * regarding  this  software system or assume any liability for its *
+#   // * use.  Please see the license in the file  LICENSE  and URL above *
+#   // * for the full disclaimer and the limitation of liability.         *
+#   // *                                                                  *
+#   // * This  code  implementation is the result of  the  scientific and *
+#   // * technical work of the GEANT4 collaboration.                      *
+#   // * By using,  copying,  modifying or  distributing the software (or *
+#   // * any work based  on the software)  you  agree  to acknowledge its *
+#   // * use  in  resulting  scientific  publications,  and indicate your *
+#   // * acceptance of all terms of the Geant4 Software license.          *
+#   // ********************************************************************
+#   //
+#   //! \file G4GeomConfig.hh
+#   //! \brief Public preprocessor definitions for geometry
+#   
+#   #ifndef G4GEOMCONFIG_HH
+#   #define G4GEOMCONFIG_HH
+#   
+#   //! \def G4GEOM_USE_USOLIDS
+#   //! \brief Defined if all Geant4 solids use VecGeom implementations
+#   /* #undef G4GEOM_USE_USOLIDS */
+#   
+#   //! \def G4GEOM_USE_USOLIDS_EXIT_NORMAL
+#   //! \brief Defined if VecGeom provides exit normals and a supporting-plane flag
+#   /* #undef G4GEOM_USE_USOLIDS_EXIT_NORMAL */
+#   
+#   //! \def G4GEOM_USE_PARTIAL_USOLIDS
+#   //! \brief Defined if selected Geant4 solids use VecGeom implementations
+#   /* #undef G4GEOM_USE_PARTIAL_USOLIDS */
+#   
+#   #ifdef G4GEOM_USE_PARTIAL_USOLIDS
+#   //! \def G4GEOM_USE_UBOX
+#   //! \brief Defined if G4Box is replaced with VecGeom UnplacedBox
+#   /* #undef G4GEOM_USE_UBOX */
+#   
+#   //! \def G4GEOM_USE_UCONS
+#   //! \brief Defined if G4Cons is replaced with VecGeom GenericUnplacedCone
+#   /* #undef G4GEOM_USE_UCONS */
+#   
+#   //! \def G4GEOM_USE_UCTUBS
+#   //! \brief Defined if G4CutTubs is replaced with VecGeom UnplacedCutTube
+#   /* #undef G4GEOM_USE_UCTUBS */
+#   
+#   //! \def G4GEOM_USE_UEXTRUDEDSOLID
+#   //! \brief Defined if G4ExtrudedSolid is replaced with VecGeom UnplacedExtruded
+#   /* #undef G4GEOM_USE_UEXTRUDEDSOLID */
+#   
+#   //! \def G4GEOM_USE_UHYPE
+#   //! \brief Defined if G4Hype is replaced with VecGeom GenericUnplacedHype
+#   /* #undef G4GEOM_USE_UHYPE */
+#   
+#   //! \def G4GEOM_USE_UGENERICPOLYCONE
+#   //! \brief Defined if G4GenericPolycone is replaced with VecGeom UnplacedGenericPolycone
+#   /* #undef G4GEOM_USE_UGENERICPOLYCONE */
+#   
+#   //! \def G4GEOM_USE_UGENERICTRAP
+#   //! \brief Defined if G4GenericTrap is replaced with VecGeom UnplacedGenTrap
+#   /* #undef G4GEOM_USE_UGENERICTRAP */
+#   
+#   //! \def G4GEOM_USE_UORB
+#   //! \brief Defined if G4Orb is replaced with VecGeom UnplacedOrb
+#   /* #undef G4GEOM_USE_UORB */
+#   
+#   //! \def G4GEOM_USE_UPARA
+#   //! \brief Defined if G4Para is replaced with VecGeom UnplacedParallelepiped
+#   /* #undef G4GEOM_USE_UPARA */
+#   
+#   //! \def G4GEOM_USE_UPARABOLOID
+#   //! \brief Defined if G4Paraboloid is replaced with VecGeom UnplacedParaboloid
+#   /* #undef G4GEOM_USE_UPARABOLOID */
+#   
+#   //! \def G4GEOM_USE_UPOLYCONE
+#   //! \brief Defined if G4Polycone is replaced with VecGeom GenericUnplacedPolycone
+#   /* #undef G4GEOM_USE_UPOLYCONE */
+#   
+#   //! \def G4GEOM_USE_UPOLYHEDRA
+#   //! \brief Defined if G4Polyhedra is replaced with VecGeom UnplacedPolyhedron
+#   /* #undef G4GEOM_USE_UPOLYHEDRA */
+#   
+#   //! \def G4GEOM_USE_USPHERE
+#   //! \brief Defined if G4Box is replaced with VecGeom UnplacedSphere
+#   /* #undef G4GEOM_USE_USPHERE */
+#   
+#   //! \def G4GEOM_USE_UTESSELLATEDSOLID
+#   //! \brief Defined if G4TessellatedSolid is replaced with VecGeom UnplacedTessellated
+#   /* #undef G4GEOM_USE_UTESSELLATEDSOLID */
+#   
+#   //! \def G4GEOM_USE_UTET
+#   //! \brief Defined if G4Tet is replaced with VecGeom UnplacedTet
+#   /* #undef G4GEOM_USE_UTET */
+#   
+#   //! \def G4GEOM_USE_UTRAP
+#   //! \brief Defined if G4Trap is replaced with VecGeom UnplacedTrapezoid
+#   /* #undef G4GEOM_USE_UTRAP */
+#   
+#   //! \def G4GEOM_USE_UTRD
+#   //! \brief Defined if G4Trd is replaced with VecGeom GenericUnplacedTrd
+#   /* #undef G4GEOM_USE_UTRD */
+#   
+#   //! \def G4GEOM_USE_UTORUS
+#   //! \brief Defined if G4Torus is replaced with VecGeom UnplacedTorus2
+#   /* #undef G4GEOM_USE_UTORUS */
+#   
+#   //! \def G4GEOM_USE_UTUBS
+#   //! \brief Defined if G4Tubs is replaced with VecGeom GenericUnplacedTube
+#   /* #undef G4GEOM_USE_UTUBS */
+#   
+#   #endif // G4GEOM_USE_PARTIAL_USOLIDS
+#   
+#   #endif // G4GEOMCONFIG_HH
+#
+# Diagnostics (one line each; 'no diagnostics' if the file parsed cleanly):
+src/ActionInitialization.cc: no diagnostics
+src/DetectorConstruction.cc: no diagnostics
+src/EventAction.cc: no diagnostics
+src/PrimaryGeneratorAction.cc: no diagnostics
+src/RunAction.cc: no diagnostics
+src/SteppingAction.cc: no diagnostics

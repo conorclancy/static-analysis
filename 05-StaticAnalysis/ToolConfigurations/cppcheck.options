@@ -1,0 +1,8 @@
+# cppcheck options used by run_all.sh step "cppcheck" (REQ-014). Include paths are added by the step.
+--enable=all
+--inconclusive
+--language=c++
+--std=c++17
+--suppress=missingIncludeSystem
+--xml
+--xml-version=2

@@ -1,0 +1,5 @@
+# lizard options used by run_all.sh step "complexity" (REQ-007). One option per line.
+# CSV output, C++ only; no warning threshold (the CC guideline of 10 is applied afterwards).
+--csv
+--languages
+cpp

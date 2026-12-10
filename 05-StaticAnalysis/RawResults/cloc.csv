@@ -1,0 +1,18 @@
+language,filename,blank,comment,code,"github.com/AlDanial/cloc v 2.06"
+Markdown,snapshot/geant4-v11.5.0/examples/basic/B1/README.md,39,0,162
+C++,snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc,26,53,87
+C++,snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc,24,45,84
+C++,snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc,19,37,52
+C++,snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc,17,57,42
+CMake,snapshot/geant4-v11.5.0/examples/basic/B1/CMakeLists.txt,5,19,23
+C/C++ Header,snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh,13,29,22
+C/C++ Header,snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh,11,32,22
+C++,snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc,12,30,22
+C++,snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc,13,34,22
+C/C++ Header,snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh,12,29,19
+C/C++ Header,snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh,12,34,19
+C/C++ Header,snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh,12,30,18
+C/C++ Header,snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh,9,29,15
+C++,snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc,11,32,14
+make,snapshot/geant4-v11.5.0/examples/basic/B1/GNUmakefile,6,3,12
+SUM,,241,493,635

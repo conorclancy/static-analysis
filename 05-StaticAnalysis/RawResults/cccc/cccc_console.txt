@@ -1,0 +1,100 @@
+$ cccc --lang=c++ --outdir=05-StaticAnalysis/RawResults/cccc snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh
+snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc
+snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc
+snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc
+snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc
+snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc
+snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc
+snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc
+snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh
+snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh
+snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh
+snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh
+snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh
+CCCC - a code counter for C and C++
+===================================
+
+A program to analyse C and C++ source code and report on
+some simple software metrics
+Version 3.1.6
+Copyright Tim Littlefair, 1995, 1996, 1997, 1998, 1999, 2000
+with contributions from Bill McLean, Herman Hueni, Lynn Wilson 
+Peter Bell, Thomas Hieber and Kenneth H. Cox.
+
+The development of this program was heavily dependent on
+the Purdue Compiler Construction Tool Set (PCCTS) 
+by Terence Parr, Will Cohen, Hank Dietz, Russel Quoung,
+Tom Moog and others.
+
+CCCC comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions.  See the file COPYING in the source
+code distribution for details.
+Parsing
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc as C/C++ (c++)
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc(65): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc(36): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc(167): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc(39): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc(58): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc(33): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc(109): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc(39): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc(154): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc(43): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc(70): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc(39): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh(42): syntax error at token ActionInitialization
+snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh(42): trying to match class_block_item_list at 'ActionInitialization'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh(54): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh(34): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh(45): syntax error at token DetectorConstruction
+snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh(45): trying to match class_block_item_list at 'DetectorConstruction'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh(52): syntax error at token protected
+snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh(52): trying to match opt_instance_list at 'protected'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh(56): syntax error at token }
+snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh(56): trying to match start at '}'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh(48): syntax error at token ~
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh(48): trying to match class_block_item_list at '~'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh(55): syntax error at token private
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh(55): trying to match opt_instance_list at 'private'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh(60): syntax error at token }
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh(60): trying to match start at '}'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh(49): syntax error at token ~
+snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh(49): trying to match class_block_item_list at '~'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh(57): syntax error at token private
+snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh(57): trying to match opt_instance_list at 'private'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh(61): syntax error at token }
+snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh(61): trying to match start at '}'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh(51): syntax error at token ~
+snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh(51): trying to match class_block_item_list at '~'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh(66): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh(38): trying to match namespace_block at 'namespace'
+Processing snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh as C/C++ (c++)
+snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh(47): syntax error at token ~
+snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh(47): trying to match class_block_item_list at '~'
+snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh(61): syntax error at token <EOF>
+snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh(36): trying to match namespace_block at 'namespace'
+
+Generating HTML reports
+
+Generating XML reports
+
+Primary HTML output is in 05-StaticAnalysis/RawResults/cccc/cccc.html
+Detailed HTML reports on modules and source are in 05-StaticAnalysis/RawResults/cccc
+Primary XML output is in 05-StaticAnalysis/RawResults/cccc/cccc.xml
+Detailed XML reports on modules are in 05-StaticAnalysis/RawResults/cccc
+Database dump is in 05-StaticAnalysis/RawResults/cccc/cccc.db
+

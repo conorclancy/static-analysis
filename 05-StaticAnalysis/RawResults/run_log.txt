@@ -1,0 +1,55 @@
+# run_all.sh started 2026-12-10T14:17:31Z
+$ bash 05-StaticAnalysis/ToolConfigurations/fetch_snapshot.sh
+snapshot: snapshot/geant4-v11.5.0 already present (fetched 2026-12-09T20:57:17Z); not re-downloading
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.revision --root .
+Commit check: MATCH
+G4VERSION_NUMBER: 1150
+wrote 07-Evidence/RepositoryVersion.md
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.tools --root .
+lizard: 1.26.1
+cloc: 2.06
+cccc: 1:3.2.0+dfsg1-2build1 (Debian package; cccc has no --version)
+cppcheck: Cppcheck 2.19.0
+graphviz dot: dot - graphviz version 14.1.2 (0)
+libclang: 18.1.1 (pip wheel; library reports: clang version 18.1.1)
+python: Python 3.14.4 (venv 05-StaticAnalysis/.venv/bin/python)
+wrote 05-StaticAnalysis/ToolConfigurations/tools.md
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.complexity inventory --root .
+$ cloc --by-file --quiet --hide-rate snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc snapshot/geant4-v11.5.0/examples/basic/B1/CMakeLists.txt
+wrote 05-StaticAnalysis/RawResults/inventory.txt (23 files, 14 in scope)
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.complexity complexity --root .
+$ 05-StaticAnalysis/.venv/bin/lizard --csv --languages cpp snapshot/geant4-v11.5.0/examples/basic/B1
+$ cloc --by-file --csv --quiet --hide-rate snapshot/geant4-v11.5.0/examples/basic/B1
+lizard: 19 functions; 0 functions above the literature guideline of 10
+wrote lizard_functions.csv, cloc.csv, complexity_summary.csv, cc_over_guideline.csv, complexity_summary.md in 05-StaticAnalysis/RawResults
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.cccc --root .
+$ cccc --lang=c++ --outdir=05-StaticAnalysis/RawResults/cccc snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh
+ActionInitialization: {'WMC': 2, 'DIT': 1, 'NOC': 0, 'CBO': 1}
+DetectorConstruction: {'WMC': 1, 'DIT': 1, 'NOC': 0, 'CBO': 1}
+EventAction: {'WMC': 3, 'DIT': 1, 'NOC': 0, 'CBO': 4}
+PrimaryGeneratorAction: {'WMC': 3, 'DIT': 1, 'NOC': 0, 'CBO': 2}
+RunAction: {'WMC': 4, 'DIT': 1, 'NOC': 0, 'CBO': 4}
+SteppingAction: {'WMC': 2, 'DIT': 1, 'NOC': 0, 'CBO': 3}
+wrote 05-StaticAnalysis/RawResults/cccc/ (cccc.html, cccc.xml, NOTES.md; 42 parse messages)
+# exit 0
+$ 05-StaticAnalysis/.venv/bin/python 05-StaticAnalysis/ToolConfigurations/ck_metrics.py --root .
+parsing snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc
+parsing snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc
+parsing snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc
+parsing snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc
+parsing snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc
+parsing snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc
+wrote 05-StaticAnalysis/RawResults/ck_parse_diagnostics.txt (6 lines)
+ActionInitialization: WMC=2, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=4, CBO_external=1, RFC=12, LCOM=2
+DetectorConstruction: WMC=2, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=2, CBO_external=10, RFC=13, LCOM=1
+EventAction: WMC=4, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=3, CBO_external=2, RFC=6, LCOM=1
+PrimaryGeneratorAction: WMC=6, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=2, CBO_external=15, RFC=23, LCOM=1
+RunAction: WMC=8, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=4, CBO_external=13, RFC=29, LCOM=2
+SteppingAction: WMC=3, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=3, CBO_external=8, RFC=13, LCOM=1
+wrote 05-StaticAnalysis/CKMetrics/ck_metrics.csv and 6 working files
+# exit 0

@@ -55,6 +55,10 @@ step_complexity() { pyrun sa.complexity complexity --root .; }
 step_cccc() { pyrun sa.cccc --root .; }                            # REQ-008: RawResults/cccc/
 # REQ-009/REQ-010: CKMetrics/working/<Class>.md, ck_parse_diagnostics.txt, ck_metrics.csv
 step_ck() { run_cmd "$PY" "$TC/ck_metrics.py" --root .; }
+step_includes() { pyrun sa.deps includes --root .; }               # REQ-011: RawResults/includes.txt
+# REQ-012: RawResults/dependencies/{file,class}_deps.{dot,png}, class_deps.csv
+step_graphs() { pyrun sa.deps graphs --root .; }
+step_scoring() { pyrun sa.deps scoring --root .; }                 # REQ-013: scoring_chain.md
 
 for step in "${STEPS[@]}"; do
   fn="step_$step"

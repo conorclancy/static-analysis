@@ -82,7 +82,8 @@ TOOLS: list[Tool] = [
         "dot",
         "graphviz",
         "dot.options",
-        f"dot {{opts}} {RAW}/<graph>.dot -o {RAW}/<graph>.png",
+        f"dot {{opts}} {RAW}/dependencies/<graph>.dot -o {RAW}/dependencies/<graph>.png "
+        f"(<graph> = file_deps, class_deps; run by python -m sa.deps graphs)",
     ),
     Tool(
         "libclang",

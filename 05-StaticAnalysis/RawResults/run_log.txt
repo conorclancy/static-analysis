@@ -1,4 +1,4 @@
-# run_all.sh started 2026-12-10T14:17:31Z
+# run_all.sh started 2026-12-10T14:36:03Z
 $ bash 05-StaticAnalysis/ToolConfigurations/fetch_snapshot.sh
 snapshot: snapshot/geant4-v11.5.0 already present (fetched 2026-12-09T20:57:17Z); not re-downloading
 # exit 0
@@ -52,4 +52,15 @@ PrimaryGeneratorAction: WMC=6, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_inte
 RunAction: WMC=8, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=4, CBO_external=13, RFC=29, LCOM=2
 SteppingAction: WMC=3, DIT_B1_only=0, DIT_incl_Geant4=1, NOC=0, CBO_internal=3, CBO_external=8, RFC=13, LCOM=1
 wrote 05-StaticAnalysis/CKMetrics/ck_metrics.csv and 6 working files
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.deps includes --root .
+wrote 05-StaticAnalysis/RawResults/includes.txt (59 includes)
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.deps graphs --root .
+$ dot -Tpng -Gdpi=150 05-StaticAnalysis/RawResults/dependencies/file_deps.dot -o 05-StaticAnalysis/RawResults/dependencies/file_deps.png
+$ dot -Tpng -Gdpi=150 05-StaticAnalysis/RawResults/dependencies/class_deps.dot -o 05-StaticAnalysis/RawResults/dependencies/class_deps.png
+wrote file_deps.dot/.png (58 edges), class_deps.dot/.png and class_deps.csv (77 edges, 18 B1-internal) in 05-StaticAnalysis/RawResults/dependencies
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.deps scoring --root .
+wrote 05-StaticAnalysis/RawResults/dependencies/scoring_chain.md (9 rows)
 # exit 0

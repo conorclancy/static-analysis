@@ -10,7 +10,7 @@ The delivery pipeline updates the Status column as it works.
 | F-003 | Size and complexity metrics | REQ-006, REQ-007 | testing |
 | F-004 | CK metrics (CCCC + RFC/LCOM script) | REQ-008, REQ-009, REQ-010 | testing |
 | F-005 | Dependency analysis and scoring chain | REQ-011, REQ-012, REQ-013 | testing |
-| F-006 | Classified static findings | REQ-014 | planned |
+| F-006 | Classified static findings | REQ-014 | testing |
 | F-007 | Verification evidence and EV location check | REQ-015, REQ-016 | planned |
 | F-008 | One-command reproducible pipeline | REQ-017 | planned |
 | F-009 | Draft Findings.md and evidence stubs | REQ-018, REQ-019, REQ-020 | planned |

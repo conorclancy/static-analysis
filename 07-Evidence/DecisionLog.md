@@ -49,3 +49,8 @@ alternatives considered and the reason (at most 5 lines). Tools and versions:
 - Decision: RFC = all declared methods + distinct functions called in their bodies (only calls written in the source); coupling counts every class named or whose member is used, B1 classes in both directions.
 - Alternatives: count only B1/Geant4 methods (drop std/CLHEP); include compiler-inserted conversions; take coupling from CCCC (its parser rejects C++11 syntax in B1).
 - Reason: every counted item is a line in CKMetrics/working/<Class>.md, so each value can be checked by hand.
+
+## D10 (2026-12-10): cppcheck configuration and scope
+- Decision: run cppcheck on B1 with a flat local copy of the snapshot's source/**/include headers, Geant4's default CMake defines and Linux GCC macros (-D__linux__ -D__GNUC__=13); report and classify only findings in B1 files.
+- Alternatives: ~150 plain -I options (over 10 min on /mnt/c, and Geant4's tls.hh hits #error without compiler macros, ending the analysis early); no Geant4 headers (every G4 include unresolved, many false positives).
+- Reason: headers resolve (no missingInclude), all 183 checkers run in about 90 s, and Geant4's own header findings are out of scope; classifications are a first pass for Person 3 (reviewed_by_person3 = no).

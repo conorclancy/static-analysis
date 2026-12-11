@@ -1,8 +1,19 @@
-# cppcheck options used by run_all.sh step "cppcheck" (REQ-014). Include paths are added by the step.
+# cppcheck options used by run_all.sh step "cppcheck" (REQ-014, python -m sa.cppcheck).
+# Include paths are added by the step: -I <B1>/include and -I <flat copy of the snapshot's
+# source/**/include headers>; findings inside that copy are suppressed (B1 code only).
 --enable=all
 --inconclusive
+--inline-suppr
 --language=c++
 --std=c++17
+--quiet
 --suppress=missingIncludeSystem
---xml
---xml-version=2
+# Geant4 CMake defaults (same as the libclang parse, see sa/ckparse.py CMAKE_DEFINES)
+-DG4MULTITHREADED
+-DG4VERBOSE
+-DG4_STORE_TRAJECTORY
+# A Linux GCC toolchain, so Geant4's tls.hh selects thread_local instead of hitting #error
+-D__linux__
+-D__GNUC__=13
+-D__GNUC_MINOR__=0
+--template={file}:{line}:{column}: {severity}: {message} [{id}]

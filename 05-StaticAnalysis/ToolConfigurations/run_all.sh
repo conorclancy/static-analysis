@@ -59,6 +59,8 @@ step_includes() { pyrun sa.deps includes --root .; }               # REQ-011: Ra
 # REQ-012: RawResults/dependencies/{file,class}_deps.{dot,png}, class_deps.csv
 step_graphs() { pyrun sa.deps graphs --root .; }
 step_scoring() { pyrun sa.deps scoring --root .; }                 # REQ-013: scoring_chain.md
+# REQ-014: RawResults/cppcheck.txt, cppcheck_classified.csv
+step_cppcheck() { pyrun sa.cppcheck --root .; }
 
 for step in "${STEPS[@]}"; do
   fn="step_$step"

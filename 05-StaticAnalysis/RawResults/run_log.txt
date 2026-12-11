@@ -1,4 +1,4 @@
-# run_all.sh started 2026-12-10T14:36:03Z
+# run_all.sh started 2026-12-10T15:19:13Z
 $ bash 05-StaticAnalysis/ToolConfigurations/fetch_snapshot.sh
 snapshot: snapshot/geant4-v11.5.0 already present (fetched 2026-12-09T20:57:17Z); not re-downloading
 # exit 0
@@ -63,4 +63,9 @@ wrote file_deps.dot/.png (58 edges), class_deps.dot/.png and class_deps.csv (77 
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.deps scoring --root .
 wrote 05-StaticAnalysis/RawResults/dependencies/scoring_chain.md (9 rows)
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.cppcheck --root .
+$ cppcheck --enable=all --inconclusive --inline-suppr --language=c++ --std=c++17 --quiet --suppress=missingIncludeSystem -DG4MULTITHREADED -DG4VERBOSE -DG4_STORE_TRAJECTORY -D__linux__ -D__GNUC__=13 -D__GNUC_MINOR__=0 --template={file}:{line}:{column}: {severity}: {message} [{id}] -I snapshot/geant4-v11.5.0/examples/basic/B1/include -I <flat copy of snapshot source/**/include> --config-exclude=<flat copy of snapshot source/**/include> --suppress=*:<flat copy of snapshot source/**/include>/* snapshot/geant4-v11.5.0/examples/basic/B1
+(<flat copy of snapshot source/**/include>: 4507 headers from snapshot/geant4-v11.5.0/source)
+cppcheck: 18 diagnostics, 14 findings in B1 genuine=2, style=6, false-positive=6
 # exit 0

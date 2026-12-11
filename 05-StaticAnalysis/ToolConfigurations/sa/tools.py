@@ -75,7 +75,9 @@ TOOLS: list[Tool] = [
         "cppcheck",
         "cppcheck",
         "cppcheck.options",
-        f"cppcheck {{opts}} -I {B1_REL}/include {B1_REL} 2> {RAW}/cppcheck.xml",
+        f"cppcheck {{opts}} -I {B1_REL}/include -I <flat copy of snapshot source/**/include> "
+        f"--config-exclude=<copy> --suppress=*:<copy>/* {B1_REL} 2> {RAW}/cppcheck.txt "
+        f"(run by python -m sa.cppcheck; classified in {RAW}/cppcheck_classified.csv)",
     ),
     Tool(
         "graphviz dot",

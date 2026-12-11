@@ -1,0 +1,22 @@
+# cppcheck on Geant4 example B1, Geant4 v11.5.0 (commit fa6599bdfb5e87df16513f09129c692d1805bf13)
+# Command: cppcheck --enable=all --inconclusive --inline-suppr --language=c++ --std=c++17 --quiet --suppress=missingIncludeSystem -DG4MULTITHREADED -DG4VERBOSE -DG4_STORE_TRAJECTORY -D__linux__ -D__GNUC__=13 -D__GNUC_MINOR__=0 --template={file}:{line}:{column}: {severity}: {message} [{id}] -I snapshot/geant4-v11.5.0/examples/basic/B1/include -I <flat copy of snapshot source/**/include> --config-exclude=<flat copy of snapshot source/**/include> --suppress=*:<flat copy of snapshot source/**/include>/* snapshot/geant4-v11.5.0/examples/basic/B1
+# <flat copy of snapshot source/**/include>: 4507 headers copied from snapshot/geant4-v11.5.0/source/**/include (first sorted directory wins), plus G4GlobalConfig.hh and G4GeomConfig.hh generated from their .in templates
+# Raw diagnostics (stderr) follow, in cppcheck's order.
+snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc:0:0: information: Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches. [normalCheckLevelMaxBranches]
+snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh:47:5: style: Class 'EventAction' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh:46:5: style: Class 'SteppingAction' has a constructor with 1 argument that is not explicit. [noExplicitConstructor]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc:134:12: style: Same expression used in consecutive assignments of 'shape2DxA' and 'shape2DxB'. [duplicateAssignExpression]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc:47:3: warning: Class 'PrimaryGeneratorAction' does not have a copy constructor which is recommended since it has dynamic memory/resource management. [noCopyConstructor]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc:47:3: warning: Class 'PrimaryGeneratorAction' does not have a operator= which is recommended since it has dynamic memory/resource management. [noOperatorEq]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc:79:20: style: Variable 'envLV' can be declared as pointer to const [constVariablePointer]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc:0:0: information: Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches. [normalCheckLevelMaxBranches]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc:0:0: information: Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches. [normalCheckLevelMaxBranches]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc:53:8: style: Variable 'scoringVolume' can be declared as pointer to const [constVariablePointer]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc:56:20: style: Variable 'volume' can be declared as pointer to const [constVariablePointer]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc:41:28: style: The function 'BuildForMaster' is never used. [unusedFunction]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc:42:19: style: The function 'BeginOfEventAction' is never used. [unusedFunction]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc:49:19: style: The function 'EndOfEventAction' is never used. [unusedFunction]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc:70:17: style: The function 'BeginOfRunAction' is never used. [unusedFunction]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc:82:17: style: The function 'EndOfRunAction' is never used. [unusedFunction]
+snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc:48:22: style: The function 'UserSteppingAction' is never used. [unusedFunction]
+nofile:0:0: information: Active checkers: 183/975 (use --checkers-report=<filename> to see details) [checkersReport]

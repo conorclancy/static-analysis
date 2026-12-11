@@ -61,6 +61,8 @@ step_graphs() { pyrun sa.deps graphs --root .; }
 step_scoring() { pyrun sa.deps scoring --root .; }                 # REQ-013: scoring_chain.md
 # REQ-014: RawResults/cppcheck.txt, cppcheck_classified.csv
 step_cppcheck() { pyrun sa.cppcheck --root .; }
+step_verification() { pyrun sa.verification search --root .; }    # REQ-015: verification_evidence.md
+step_evlocations() { pyrun sa.verification evlocations --root .; } # REQ-016: ev_location_check.md
 
 for step in "${STEPS[@]}"; do
   fn="step_$step"

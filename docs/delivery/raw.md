@@ -12,7 +12,7 @@ Nothing here needs to be tidy. The other docs are distilled from this one, and t
 Geant4 Requirements Engineering project, University of Limerick (Block 3.2, 2026–27).
 Owner: Person 3. Prepared 8 December 2026 from the Team Action Plan (8 Dec), the CP1–CP3 working draft (16 Nov) and the Week 1 assessment slides.
 
-This file describes the static-analysis workstream so it can be carried out step by step, for example with Claude Code. Nothing below has been run yet. Every number in the final findings must come from a tool output saved in `RawResults/`.
+This file describes the static-analysis workstream so it can be carried out step by step, for example with an AI coding assistant. Nothing below has been run yet. Every number in the final findings must come from a tool output saved in `RawResults/`.
 
 ---
 

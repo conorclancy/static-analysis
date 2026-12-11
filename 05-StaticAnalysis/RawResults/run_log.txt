@@ -1,4 +1,4 @@
-# run_all.sh started 2026-12-10T15:19:13Z
+# run_all.sh started 2026-12-11T23:28:28Z
 $ bash 05-StaticAnalysis/ToolConfigurations/fetch_snapshot.sh
 snapshot: snapshot/geant4-v11.5.0 already present (fetched 2026-12-09T20:57:17Z); not re-downloading
 # exit 0
@@ -68,4 +68,17 @@ $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bi
 $ cppcheck --enable=all --inconclusive --inline-suppr --language=c++ --std=c++17 --quiet --suppress=missingIncludeSystem -DG4MULTITHREADED -DG4VERBOSE -DG4_STORE_TRAJECTORY -D__linux__ -D__GNUC__=13 -D__GNUC_MINOR__=0 --template={file}:{line}:{column}: {severity}: {message} [{id}] -I snapshot/geant4-v11.5.0/examples/basic/B1/include -I <flat copy of snapshot source/**/include> --config-exclude=<flat copy of snapshot source/**/include> --suppress=*:<flat copy of snapshot source/**/include>/* snapshot/geant4-v11.5.0/examples/basic/B1
 (<flat copy of snapshot source/**/include>: 4507 headers from snapshot/geant4-v11.5.0/source)
 cppcheck: 18 diagnostics, 14 findings in B1 genuine=2, style=6, false-positive=6
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.verification search --root .
+$ (cd snapshot/geant4-v11.5.0 && grep -rn exampleB1 --include=CMakeLists.txt --include=*.cmake .)
+$ (cd snapshot/geant4-v11.5.0 && grep -rn -E 'add_test|geant4_add_test|enable_testing|include\(CTest\)' --include=CMakeLists.txt --include=*.cmake .)
+$ (cd snapshot/geant4-v11.5.0 && find . -maxdepth 1 -name tests)
+$ (cd snapshot/geant4-v11.5.0 && grep -rn -E '\bassert\b|static_assert|G4Exception\(' --include=*.cc --include=*.hh examples/basic/B1)
+$ (cd snapshot/geant4-v11.5.0 && grep -rn -i -E 'compare|reference|tolerance|expected|abs\(.*-' --include=*.cc --include=*.hh examples/basic/B1)
+$ (cd snapshot/geant4-v11.5.0 && grep -n -E '^/run/beamOn|^/gun/' examples/basic/B1/exampleB1.in examples/basic/B1/run1.mac examples/basic/B1/run2.mac)
+$ (cd snapshot/geant4-v11.5.0 && grep -n -E 'End of Global Run|cumulated edep|mass of scoring volume|Absorbed dose' examples/basic/B1/exampleB1.out)
+wrote 05-StaticAnalysis/RawResults/verification_evidence.md: 5 FRs -> example macro only
+# exit 0
+$ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.verification evlocations --root .
+wrote 05-StaticAnalysis/RawResults/ev_location_check.md
 # exit 0

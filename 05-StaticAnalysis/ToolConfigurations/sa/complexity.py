@@ -76,6 +76,7 @@ def in_scope_cc(b1: Path) -> list[Path]:
 def _run(cmd: list[str], root: Path) -> str:
     print("$ " + " ".join(cmd), flush=True)
     proc = subprocess.run(cmd, cwd=root, capture_output=True, text=True, check=False)
+    print(f"# exit {proc.returncode}", flush=True)
     if proc.returncode != 0:
         sys.stdout.write(proc.stdout + proc.stderr)
         raise SystemExit(f"command failed with exit {proc.returncode}: {cmd[0]}")

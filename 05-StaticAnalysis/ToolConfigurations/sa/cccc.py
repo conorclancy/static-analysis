@@ -160,6 +160,7 @@ def main(argv: list[str] | None = None) -> int:
     cmd = command(root)
     print("$ " + " ".join(cmd), flush=True)
     proc = subprocess.run(cmd, cwd=root, capture_output=True, text=True, check=False)
+    print(f"# exit {proc.returncode}", flush=True)
     log = proc.stdout + proc.stderr
     (out / "cccc_console.txt").write_text("$ " + " ".join(cmd) + "\n" + log)
     if proc.returncode != 0 or not (out / "cccc.xml").exists():

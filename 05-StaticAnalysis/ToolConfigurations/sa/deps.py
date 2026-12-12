@@ -332,6 +332,7 @@ def render_png(root: Path, dot_path: Path) -> Path:
     ]
     print("$ " + " ".join(cmd), flush=True)
     proc = subprocess.run(cmd, cwd=root, capture_output=True, text=True, check=False)
+    print(f"# exit {proc.returncode}", flush=True)
     if proc.returncode != 0:
         sys.stdout.write(proc.stdout + proc.stderr)
         raise SystemExit(f"dot failed with exit {proc.returncode}")

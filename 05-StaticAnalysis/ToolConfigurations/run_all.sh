@@ -85,3 +85,12 @@ for step in "${STEPS[@]}"; do
   fi
   if [ "$step" = "$UNTIL" ]; then break; fi
 done
+
+# Summary of the files written (design.md).
+echo "Files written (see $LOG for every command and its exit code):"
+for f in 07-Evidence/RepositoryVersion.md "$TC/tools.md" "$SA/RawResults"/*.txt "$SA/RawResults"/*.csv \
+  "$SA/RawResults"/*.md "$SA/RawResults/cccc/cccc.xml" "$SA/RawResults/dependencies"/* \
+  "$SA/CKMetrics/ck_metrics.csv" "$SA/CKMetrics/working"/*.md "$SA/Findings.md" \
+  07-Evidence/EvidenceRegister_EV07.md 07-Evidence/AIUsage.md; do
+  if [ -e "$f" ]; then echo "  $f"; fi
+done

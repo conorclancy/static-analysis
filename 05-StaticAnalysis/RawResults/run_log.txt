@@ -1,4 +1,4 @@
-# run_all.sh started 2026-12-12T00:00:42Z
+# run_all.sh started 2026-12-12T00:08:01Z
 $ bash 05-StaticAnalysis/ToolConfigurations/fetch_snapshot.sh
 snapshot: snapshot/geant4-v11.5.0 already present (fetched 2026-12-09T20:57:17Z); not re-downloading
 # exit 0
@@ -19,16 +19,20 @@ wrote 05-StaticAnalysis/ToolConfigurations/tools.md
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.complexity inventory --root .
 $ cloc --by-file --quiet --hide-rate snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc snapshot/geant4-v11.5.0/examples/basic/B1/CMakeLists.txt
+# exit 0
 wrote 05-StaticAnalysis/RawResults/inventory.txt (23 files, 14 in scope)
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.complexity complexity --root .
 $ 05-StaticAnalysis/.venv/bin/lizard --csv --languages cpp snapshot/geant4-v11.5.0/examples/basic/B1
+# exit 0
 $ cloc --by-file --csv --quiet --hide-rate snapshot/geant4-v11.5.0/examples/basic/B1
+# exit 0
 lizard: 19 functions; 0 functions above the literature guideline of 10
 wrote lizard_functions.csv, cloc.csv, complexity_summary.csv, cc_over_guideline.csv, complexity_summary.md in 05-StaticAnalysis/RawResults
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.cccc --root .
 $ cccc --lang=c++ --outdir=05-StaticAnalysis/RawResults/cccc snapshot/geant4-v11.5.0/examples/basic/B1/exampleB1.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/ActionInitialization.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/DetectorConstruction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/EventAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/PrimaryGeneratorAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/RunAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/src/SteppingAction.cc snapshot/geant4-v11.5.0/examples/basic/B1/include/ActionInitialization.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/DetectorConstruction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/EventAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/PrimaryGeneratorAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/RunAction.hh snapshot/geant4-v11.5.0/examples/basic/B1/include/SteppingAction.hh
+# exit 0
 ActionInitialization: {'WMC': 2, 'DIT': 1, 'NOC': 0, 'CBO': 1}
 DetectorConstruction: {'WMC': 1, 'DIT': 1, 'NOC': 0, 'CBO': 1}
 EventAction: {'WMC': 3, 'DIT': 1, 'NOC': 0, 'CBO': 4}
@@ -58,7 +62,9 @@ wrote 05-StaticAnalysis/RawResults/includes.txt (59 includes)
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.deps graphs --root .
 $ dot -Tpng -Gdpi=150 05-StaticAnalysis/RawResults/dependencies/file_deps.dot -o 05-StaticAnalysis/RawResults/dependencies/file_deps.png
+# exit 0
 $ dot -Tpng -Gdpi=150 05-StaticAnalysis/RawResults/dependencies/class_deps.dot -o 05-StaticAnalysis/RawResults/dependencies/class_deps.png
+# exit 0
 wrote file_deps.dot/.png (58 edges), class_deps.dot/.png and class_deps.csv (77 edges, 18 B1-internal) in 05-StaticAnalysis/RawResults/dependencies
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.deps scoring --root .
@@ -67,16 +73,24 @@ wrote 05-StaticAnalysis/RawResults/dependencies/scoring_chain.md (9 rows)
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.cppcheck --root .
 $ cppcheck --enable=all --inconclusive --inline-suppr --language=c++ --std=c++17 --quiet --suppress=missingIncludeSystem -DG4MULTITHREADED -DG4VERBOSE -DG4_STORE_TRAJECTORY -D__linux__ -D__GNUC__=13 -D__GNUC_MINOR__=0 --template={file}:{line}:{column}: {severity}: {message} [{id}] -I snapshot/geant4-v11.5.0/examples/basic/B1/include -I <flat copy of snapshot source/**/include> --config-exclude=<flat copy of snapshot source/**/include> --suppress=*:<flat copy of snapshot source/**/include>/* snapshot/geant4-v11.5.0/examples/basic/B1
 (<flat copy of snapshot source/**/include>: 4507 headers from snapshot/geant4-v11.5.0/source)
+# exit 0
 cppcheck: 18 diagnostics, 14 findings in B1 genuine=2, style=6, false-positive=6
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.verification search --root .
 $ (cd snapshot/geant4-v11.5.0 && grep -rn exampleB1 --include=CMakeLists.txt --include=*.cmake .)
+# exit 0
 $ (cd snapshot/geant4-v11.5.0 && grep -rn -E 'add_test|geant4_add_test|enable_testing|include\(CTest\)' --include=CMakeLists.txt --include=*.cmake .)
+# exit 1
 $ (cd snapshot/geant4-v11.5.0 && find . -maxdepth 1 -name tests)
+# exit 0
 $ (cd snapshot/geant4-v11.5.0 && grep -rn -E '\bassert\b|static_assert|G4Exception\(' --include=*.cc --include=*.hh examples/basic/B1)
+# exit 0
 $ (cd snapshot/geant4-v11.5.0 && grep -rn -i -E 'compare|reference|tolerance|expected|abs\(.*-' --include=*.cc --include=*.hh examples/basic/B1)
+# exit 1
 $ (cd snapshot/geant4-v11.5.0 && grep -n -E '^/run/beamOn|^/gun/' examples/basic/B1/exampleB1.in examples/basic/B1/run1.mac examples/basic/B1/run2.mac)
+# exit 0
 $ (cd snapshot/geant4-v11.5.0 && grep -n -E 'End of Global Run|cumulated edep|mass of scoring volume|Absorbed dose' examples/basic/B1/exampleB1.out)
+# exit 0
 wrote 05-StaticAnalysis/RawResults/verification_evidence.md: 5 FRs -> example macro only
 # exit 0
 $ env PYTHONPATH=05-StaticAnalysis/ToolConfigurations 05-StaticAnalysis/.venv/bin/python -m sa.verification evlocations --root .

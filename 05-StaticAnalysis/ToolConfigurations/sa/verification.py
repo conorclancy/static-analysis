@@ -135,6 +135,7 @@ SEARCHES = [
 def run_search(snapshot: Path, s: Search) -> tuple[int, list[str]]:
     print("$ (cd " + SNAP_REL.as_posix() + " && " + " ".join(_shell(a) for a in s.cmd) + ")")
     proc = subprocess.run(s.cmd, cwd=snapshot, capture_output=True, text=True, check=False)
+    print(f"# exit {proc.returncode}", flush=True)
     if proc.returncode > 1:  # grep: 1 = no match
         sys.stdout.write(proc.stderr)
         raise SystemExit(f"search {s.key} failed with exit {proc.returncode}")

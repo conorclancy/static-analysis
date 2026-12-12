@@ -197,6 +197,7 @@ def run(root: Path) -> list[Diagnostic]:
         print(f"$ {shown}", flush=True)
         print(f"({HEADERS_PLACEHOLDER}: {n} headers from {SNAP_REL.as_posix()}/source)")
         proc = subprocess.run(cmd, cwd=root, capture_output=True, text=True, check=False)
+        print(f"# exit {proc.returncode}", flush=True)
     if proc.returncode != 0:
         sys.stdout.write(proc.stdout + proc.stderr)
         raise SystemExit(f"cppcheck failed with exit {proc.returncode}")

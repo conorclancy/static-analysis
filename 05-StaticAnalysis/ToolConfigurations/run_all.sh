@@ -63,6 +63,8 @@ step_scoring() { pyrun sa.deps scoring --root .; }                 # REQ-013: sc
 step_cppcheck() { pyrun sa.cppcheck --root .; }
 step_verification() { pyrun sa.verification search --root .; }    # REQ-015: verification_evidence.md
 step_evlocations() { pyrun sa.verification evlocations --root .; } # REQ-016: ev_location_check.md
+# REQ-018..020: Findings.md, 07-Evidence/EvidenceRegister_EV07.md, 07-Evidence/AIUsage.md
+step_findings() { pyrun sa.findings --root .; }
 
 for step in "${STEPS[@]}"; do
   fn="step_$step"
@@ -81,5 +83,5 @@ for step in "${STEPS[@]}"; do
   else
     echo "[skip] $step (not implemented yet)"
   fi
-  [ "$step" = "$UNTIL" ] && break
+  if [ "$step" = "$UNTIL" ]; then break; fi
 done
